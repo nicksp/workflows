@@ -21,7 +21,7 @@ importers:
         specifier: ^9.39.5
         version: 9.39.5(jiti@2.6.1)
       prettier:
-        specifier: ^3.10.2
+        specifier: ^3.10.3
         version: 3.10.3
 
 packages:
